@@ -1,13 +1,13 @@
-# Awesome Visual Artist Tools
+# Awesome Visual Artist Resources & Tools
 
-A curated list of tools and sources for working visual artists: portfolio websites, places to sell, open calls, residencies, grants and archive software.
-
-> **Disclosure.** This list is maintained by [ArtFond](https://artfond.me/en), a website platform for visual artists. We list ArtFond first in its section because it is ours. Every other entry is here because artists use it, not because anyone paid. We do not accept paid placements. Corrections and additions are welcome through pull requests.
+A curated directory of portfolio and catalogue platforms, open-call databases, residency finders, grant directories, marketplaces and archive software for visual artists, painters, sculptors, printmakers and photographers.
 
 ## Contents
 
-- [Portfolio websites built for artists](#portfolio-websites-built-for-artists)
-- [General website builders](#general-website-builders)
+- [Website and portfolio platforms](#website-and-portfolio-platforms)
+  - [Artwork-centric and career platforms](#artwork-centric-and-career-platforms)
+  - [Design-first website builders](#design-first-website-builders)
+  - [General website and store builders](#general-website-and-store-builders)
 - [Portfolio communities](#portfolio-communities)
 - [Places to sell art online](#places-to-sell-art-online)
 - [Open calls](#open-calls)
@@ -17,19 +17,29 @@ A curated list of tools and sources for working visual artists: portfolio websit
 - [Archive and inventory software](#archive-and-inventory-software)
 - [Guides and comparisons](#guides-and-comparisons)
 
-## Portfolio websites built for artists
+## Website and portfolio platforms
 
-Builders made for showing artwork rather than for any kind of business.
+### Artwork-centric and career platforms
 
-- [ArtFond](https://artfond.me/en/website-for-artists) - Artist website, shop, certificates of authenticity and PDF portfolio from one record of each artwork. Up to seven site languages. From $19 a month, 14-day trial without a card, no free plan. Sales commission 10%, 5% or 3% depending on the plan, 0% on the top plan. *(Maintained by the authors of this list.)*
+Built around a record of each artwork, not around pages.
+
+- [ArtFond](https://artfond.me/en/website-for-artists) - Catalogue-first platform for visual artists. Enter an artwork once and get its page on a portfolio website, a shop listing, a PDF portfolio, a certificate of authenticity with a QR link to verify it, and an application pack for open calls (images, statement and CV). Up to seven site languages. 14-day trial without a card; sales commission 10%, 5% or 3% by plan, 0% on the top plan.
+- [FASO](https://faso.com) - Website builder focused on painters, with art contests and collector newsletters.
+- [Artlogic](https://artlogic.net) - Inventory database and viewing-room websites for galleries and large studios.
+
+### Design-first website builders
+
+Built around pages and layouts. Strong on presentation; the catalogue is up to you.
+
 - [Format](https://www.format.com) - Portfolio sites for photographers and artists, with client proofing and a store.
 - [Pixpa](https://www.pixpa.com) - Portfolio sites with a built-in store, blog and client galleries.
 - [Portfoliobox](https://www.portfoliobox.com) - Portfolio builder for artists, photographers and designers.
 - [Cargo](https://cargo.site) - Design-led site builder popular with artists and studios.
+- [Readymag](https://readymag.com) - Free-form layout editor for editorial and portfolio sites.
 - [Adobe Portfolio](https://portfolio.adobe.com) - Portfolio sites included with Adobe Creative Cloud plans.
 - [Carbonmade](https://carbonmade.com) - Simple portfolio sites for creative work.
 
-## General website builders
+### General website and store builders
 
 Not made for artists, but widely used by them.
 
@@ -61,9 +71,8 @@ Marketplaces take a commission in exchange for their audience. Check current ter
 
 ## Open calls
 
-Boards and aggregators of exhibitions, competitions and calls for entry.
+Boards and aggregators of exhibitions, competitions and calls for entry. Many calls charge entry fees; a fee is not a sign of a bad call, but check what it buys.
 
-- [ArtFond open calls](https://artfond.me/en/open-calls) - Free board of open calls, residencies and grants with deadlines, fees and eligibility, gathered from the sources below. *(Maintained by the authors of this list.)*
 - [CuratorSpace](https://www.curatorspace.com/opportunities) - UK aggregator where organisers post calls themselves.
 - [XHBT](https://xhbt.org/open-calls) - Daily aggregator of open calls worldwide.
 - [Art Jobs](https://www.artjobs.com/open-calls) - Long-running international listing of calls and jobs.
@@ -71,10 +80,9 @@ Boards and aggregators of exhibitions, competitions and calls for entry.
 - [Artwork Archive calls for entry](https://www.artworkarchive.com/call-for-entry) - Calls with clear fee and deadline fields.
 - [CaFÉ](https://www.callforentry.org) - US system for calls for entry and public art.
 - [ArtConnect](https://www.artconnect.com/opportunities) - International opportunities and artist profiles.
+- [ArtRabbit](https://www.artrabbit.com/artist-opportunities) - Artist opportunities alongside exhibition listings.
 - [e-flux announcements](https://www.e-flux.com/announcements) - Institutional announcements, including calls.
-- [The White Pube Funding Library](https://www.thewhitepube.co.uk/funding-library/) - Curated list of UK funding sources.
-
-Many calls charge entry fees. A fee is not a sign of a bad call, but it is worth checking what the fee buys.
+- [ArtFond open calls](https://artfond.me/en/open-calls) - Free board of open calls, residencies and grants with deadlines, fees and eligibility, gathered from many of the sources above.
 
 ## Residencies
 
@@ -87,6 +95,7 @@ Many calls charge entry fees. A fee is not a sign of a bad call, but it is worth
 
 - [On the Move](https://on-the-move.org/news/deadlines) - Mobility grants, residencies and public funding in Europe; no-fee opportunities.
 - [Pro Helvetia](https://prohelvetia.ch/en/whats-on/) - Swiss arts council: residencies and grants.
+- [The White Pube Funding Library](https://www.thewhitepube.co.uk/funding-library/) - Curated list of UK funding sources.
 
 ## Opportunities for Ukrainian artists
 
@@ -99,17 +108,21 @@ Many calls charge entry fees. A fee is not a sign of a bad call, but it is worth
 
 Keeping a record of works, editions, sales and exhibitions.
 
-- [ArtFond](https://artfond.me/en) - Each artwork is recorded once; its page, certificate and PDF portfolio are generated from that record. *(Maintained by the authors of this list.)*
 - [Artwork Archive](https://www.artworkarchive.com) - Inventory and career management for artists and collectors.
 - [Artlogic](https://artlogic.net) - Database and websites for galleries and artists.
+- [ArtFond](https://artfond.me/en) - Each artwork is recorded once; its page, certificate and PDF portfolio come from that record.
 
 ## Guides and comparisons
 
-- [Artist Site Guide](https://artistsiteguide.com) - Comparisons of website builders for artists in seven languages. *(Run by ArtFond.)*
+- [Artist Site Guide](https://artistsiteguide.com) - Comparisons of website builders for artists in seven languages.
 
 ## Contributing
 
-Open a pull request. One line per entry: name, link, what it does in one sentence. No referral links. Entries that stop working are removed.
+Open a pull request. One line per entry: name, link, what it does in one sentence. No referral links, no paid placements. Entries that stop working are removed.
+
+## Maintainer
+
+Maintained by [Volodymyr Vasylyshyn](https://github.com/volodymyr-vasylyshyn), founder of [ArtFond](https://artfond.me/en), which also runs Artist Site Guide, and community contributors. ArtFond appears in this list; no other entry is paid for. Pull requests with genuinely useful resources for visual artists are welcome.
 
 ## License
 
