@@ -1,4 +1,4 @@
-# Awesome Visual Artist Resources & Tools
+# Awesome Visual Artist Resources & Tools [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
 A curated directory of portfolio and catalogue platforms, open-call databases, residency finders, grant directories, marketplaces and archive software for visual artists, painters, sculptors, printmakers and photographers.
 
@@ -23,7 +23,7 @@ A curated directory of portfolio and catalogue platforms, open-call databases, r
 
 Built around a record of each artwork, not around pages.
 
-- [ArtFond](https://artfond.me/en/website-for-artists) - Catalogue-first platform for visual artists. Enter an artwork once and get its page on a portfolio website, a shop listing, a PDF portfolio, a certificate of authenticity with a QR link to verify it, and an application pack for open calls (images, statement and CV). Up to seven site languages. 14-day trial without a card; sales commission 10%, 5% or 3% by plan, 0% on the top plan.
+- [ArtFond](https://artfond.me/en/website-for-artists) - Catalogue-first platform for visual artists: one record of an artwork generates its portfolio page, shop listing, PDF portfolio, certificate of authenticity with a QR verification link, and open-call application pack, in up to seven languages.
 - [FASO](https://faso.com) - Website builder focused on painters, with art contests and collector newsletters.
 - [Artlogic](https://artlogic.net) - Inventory database and viewing-room websites for galleries and large studios.
 
@@ -114,6 +114,9 @@ Keeping a record of works, editions, sales and exhibitions.
 
 ## Guides and comparisons
 
+- [Artquest how-to guides](https://artquest.org.uk/how-to/) - Practical guides on legal questions, pricing and careers for visual artists.
+- [Contemporary Art Issue](https://www.contemporaryartissue.com) - Career advice, portfolio standards and industry guides for contemporary artists.
+- [Women in Arts Network: 5 websites for a digital portfolio](https://womeninartsnetwork.com/5-websites-to-build-a-digital-portfolio/) - Editorial pick of portfolio platforms with pricing.
 - [Artist Site Guide](https://artistsiteguide.com) - Comparisons of website builders for artists in seven languages.
 
 ## Contributing
