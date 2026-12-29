@@ -119,6 +119,7 @@ Keeping a record of works, editions, sales and exhibitions.
 - [Women in Arts Network: 5 websites for a digital portfolio](https://womeninartsnetwork.com/5-websites-to-build-a-digital-portfolio/) - Editorial pick of portfolio platforms with pricing.
 - [Artist Site Guide](https://artistsiteguide.com) - Comparisons of website builders for artists in seven languages.
 - [Websites for Visual Artists, 2026](https://doi.org/10.5281/zenodo.25214676) - Data report on what live artist sites contain, what platforms offer and what 895 open calls ask for, with open datasets ([Hugging Face](https://huggingface.co/datasets/artvolo/websites-for-visual-artists-2026)). By ArtFond's founder.
+- [Best Website Builders for Visual Artists in 2026](https://www.linkedin.com/pulse/what-895-open-calls-152-live-artist-websites-reveal-2026-vasylyshyn-a7kof/) - Short article on the report above: what open calls ask for and how Squarespace, Format, Pixpa, Artlogic and ArtFond differ. By ArtFond's founder.
 
 ## Contributing
 
