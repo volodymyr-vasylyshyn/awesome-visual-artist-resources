@@ -2,6 +2,8 @@
 
 A curated directory of portfolio and catalogue platforms, open-call databases, residency finders, grant directories, marketplaces and archive software for visual artists, painters, sculptors, printmakers and photographers.
 
+The 2026 platform comparison and its data in other languages: [Deutsch](https://volodymyr-vasylyshyn.github.io/awesome-visual-artist-resources/de/) · [Français](https://volodymyr-vasylyshyn.github.io/awesome-visual-artist-resources/fr/) · [Español](https://volodymyr-vasylyshyn.github.io/awesome-visual-artist-resources/es/) · [Italiano](https://volodymyr-vasylyshyn.github.io/awesome-visual-artist-resources/it/) · [Polski](https://volodymyr-vasylyshyn.github.io/awesome-visual-artist-resources/pl/)
+
 ## Contents
 
 - [Website and portfolio platforms](#website-and-portfolio-platforms)

@@ -1,0 +1,105 @@
+# The report figures in five languages, as published in ArtFond's comparison article.
+---
+de:
+  items:
+  - - 152 aktive Künstlerwebsites auf ArtFond, 5.203 Werke.
+    - Im Median zeigt eine Website 20 Werke. Bei 62 % der Werke steht ein Preis. 30 %
+      der Websites haben mehr als eine Sprache, und 38 % haben mindestens ein Echtheitszertifikat
+      ausgestellt.
+  - - 38 aktive Künstlerwebsites auf 13 Plattformen.
+    - Sprachverweise (hreflang), die einer Suchmaschine sagen, welche Sprachversion
+      einer Seite sie zeigen soll, fanden sich bei ArtFond und bei Behance auf allen
+      6 geprüften Seiten, bei Squarespace, Wix, Format, Pixpa und Cargo auf keiner
+      der 6. Strukturierte Daten zum Kunstwerk fanden sich bei ArtFond und bei Behance
+      auf allen 3 geprüften Werkseiten. ArtFond wurde in einem zweiten Durchlauf gemessen,
+      nach einer Korrektur unseres Teams am selben Tag.
+  - - 895 Open Calls, Residenzen und Stipendien.
+    - '38 % nennen mindestens eine Unterlage direkt auf der Ausschreibungsseite: ein
+      Artist Statement in 32 %, ein Portfolio in 24 %, einen Lebenslauf (CV) in 21 %
+      der Fälle. Wo die Zahl der Bilder genannt ist, liegt der Median bei 5. Diese
+      Anteile sind Untergrenzen: Anforderungen, die erst im Bewerbungsformular stehen,
+      sind nicht mitgezählt.'
+  note: 'Alle 152 Websites liegen auf ArtFond, und 71 % dieser Künstlerinnen und Künstler
+    sind in der Ukraine ansässig: Die Zahlen beschreiben diese Websites, nicht Künstlerwebsites
+    im Allgemeinen.'
+fr:
+  items:
+  - - 152 sites d’artistes en ligne sur ArtFond, 5 203 œuvres.
+    - Le site médian montre 20 œuvres. 62 % des œuvres affichent un prix. 30 % des
+      sites ont plus d’une langue, et 38 % ont émis au moins un certificat d’authenticité.
+  - - 38 sites d’artistes en ligne sur 13 plateformes.
+    - Les balises de langue alternative (hreflang), qui indiquent à un moteur de recherche
+      quelle version linguistique d’une page afficher, étaient présentes sur les 6
+      pages vérifiées chez ArtFond et chez Behance, et sur aucune des 6 chez Squarespace,
+      Wix, Format, Pixpa ou Cargo. Les données structurées d’œuvre figuraient sur
+      les 3 pages d’œuvre vérifiées chez ArtFond et chez Behance. ArtFond a été mesuré
+      lors d’un second passage, après un correctif apporté le jour même par notre
+      équipe.
+  - - 895 appels à candidatures, résidences et bourses.
+    - '38 % nomment au moins un document sur la page même de l’appel : une démarche
+      artistique (artist statement) dans 32 % des cas, un portfolio dans 24 %, un
+      CV dans 21 %. Quand le nombre d’images est précisé, la médiane est de 5. Ces
+      parts sont des minimums : les exigences énoncées uniquement dans le formulaire
+      de candidature ne sont pas comptées.'
+  note: 'Les 152 sites sont tous sur ArtFond, et 71 % de ces artistes sont en Ukraine :
+    les chiffres décrivent ces sites, et non les sites d’artistes en général.'
+es:
+  items:
+  - - 152 sitios de artistas publicados en ArtFond, 5.203 obras.
+    - La mediana es de 20 obras por sitio. El 62 % de las obras muestra el precio.
+      El 30 % de los sitios tiene más de un idioma y el 38 % ha emitido al menos un
+      certificado de autenticidad.
+  - - 38 sitios de artistas publicados en 13 plataformas.
+    - Las alternativas de idioma (hreflang), que indican al buscador qué versión lingüística
+      de una página debe mostrar, estaban en las 6 páginas comprobadas en ArtFond
+      y en Behance, y en ninguna de las 6 en Squarespace, Wix, Format, Pixpa o Cargo.
+      Los datos estructurados de obra estaban en las 3 páginas de obra comprobadas
+      en ArtFond y en Behance. ArtFond se midió en una segunda pasada, después de
+      una corrección que nuestro equipo hizo ese mismo día.
+  - - 895 convocatorias, residencias y becas.
+    - 'El 38 % nombra al menos un documento en la propia página de la convocatoria:
+      un statement el 32 %, un portfolio el 24 %, un CV el 21 %. Cuando se indica
+      el número de imágenes, la mediana es 5. Estos porcentajes son un mínimo: no
+      se cuentan los requisitos que solo aparecen dentro del formulario de solicitud.'
+  note: 'Los 152 sitios están todos en ArtFond, y el 71 % de esos artistas está en
+    Ucrania: las cifras describen esos sitios, no los sitios de artistas en general.'
+it:
+  items:
+  - - 152 siti d’artista online su ArtFond, 5.203 opere.
+    - Il sito mediano mostra 20 opere. Il 62% delle opere ha il prezzo in vista. Il
+      30% dei siti ha più di una lingua e il 38% ha emesso almeno un certificato di
+      autenticità.
+  - - 38 siti d’artista online su 13 piattaforme.
+    - Le alternative di lingua (hreflang), che indicano a un motore di ricerca quale
+      versione linguistica di una pagina mostrare, erano presenti in tutte le 6 pagine
+      controllate su ArtFond e su Behance, e in nessuna delle 6 su Squarespace, Wix,
+      Format, Pixpa o Cargo. I dati strutturati dell’opera erano presenti in tutte
+      le 3 pagine d’opera controllate su ArtFond e su Behance. ArtFond è stato misurato
+      in una seconda rilevazione, dopo una correzione fatta dal nostro team lo stesso
+      giorno.
+  - - 895 open call, residenze e borse.
+    - 'Il 38% indica almeno un documento già nella pagina del bando: uno statement
+      nel 32% dei casi, un portfolio nel 24%, un CV nel 21%. Quando il numero di immagini
+      è indicato, la mediana è 5. Queste quote sono stime per difetto: i requisiti
+      indicati solo all’interno del modulo di candidatura non sono conteggiati.'
+  note: 'I 152 siti sono tutti su ArtFond, e il 71% di quegli artisti è in Ucraina:
+    i numeri descrivono quei siti, non i siti d’artista in generale.'
+pl:
+  items:
+  - - 152 opublikowane strony artystów na ArtFond, 5203 prace.
+    - Mediana to 20 prac na stronie. Cenę ma podaną 62% prac. 30% stron ma więcej
+      niż jeden język, a 38% wydało co najmniej jeden certyfikat autentyczności.
+  - - 38 opublikowanych stron artystów na 13 platformach.
+    - Alternatywne wersje językowe (hreflang), które podpowiadają wyszukiwarce, którą
+      wersję językową strony pokazać, były na wszystkich 6 sprawdzonych podstronach
+      zarówno na ArtFond, jak i na Behance, i na żadnej z 6 na Squarespace, Wix, Format,
+      Pixpa ani Cargo. Dane strukturalne pracy były na wszystkich 3 sprawdzonych stronach
+      prac na ArtFond i na Behance. ArtFond mierzono w drugim przebiegu, po poprawce
+      wprowadzonej tego samego dnia przez nasz zespół.
+  - - 895 open calli, rezydencji i grantów.
+    - '38% wymienia co najmniej jeden dokument już na stronie naboru: artist statement
+      w 32%, portfolio w 24%, CV w 21%. Gdy podano liczbę zdjęć, mediana wynosi 5.
+      Te udziały to dolne granice: wymagań podanych wyłącznie w formularzu zgłoszeniowym
+      nie liczono.'
+  note: 'Wszystkie 152 strony są na ArtFond, a 71% tych artystów działa w Ukrainie:
+    liczby opisują te strony, a nie strony artystów w ogóle.'
