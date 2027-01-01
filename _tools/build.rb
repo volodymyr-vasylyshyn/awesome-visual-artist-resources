@@ -12,6 +12,11 @@ ROOT = File.expand_path("..", __dir__)
 BASE = "https://volodymyr-vasylyshyn.github.io/awesome-visual-artist-resources/"
 REPORT = "https://doi.org/10.5281/zenodo.25214676"
 DATASET = "https://huggingface.co/datasets/artvolo/websites-for-visual-artists-2026"
+# Study #2 (January 2027): the paper by its DOI, the Zenodo record, the tables.
+STUDY2 = "https://doi.org/10.5281/zenodo.25880269"
+STUDY2_RECORD = "https://zenodo.org/records/25880269"
+STUDY2_DATASET = "https://huggingface.co/datasets/artvolo/visual-artist-online-sales-benchmarks-2026"
+STUDY2_NAME = "How Visual Artists Actually Sell Art Online, 2026"
 PAGES = YAML.load_file(File.join(__dir__, "pages.yml"))
 BENCHMARK = YAML.load_file(File.join(__dir__, "benchmark.yml"))
 LANGS = PAGES.keys
@@ -146,6 +151,8 @@ TEMPLATE = ERB.new(<<~HTML, trim_mode: "-")
   <ul>
   <li><a href="<%= REPORT %>" hreflang="en"><%= t["src_report"] %></a></li>
   <li><a href="<%= DATASET %>" hreflang="en"><%= t["src_data"] %></a></li>
+  <li><a href="<%= STUDY2 %>" hreflang="en"><%= t["src_report"].sub("Websites for Visual Artists, 2026", STUDY2_NAME) %></a>, <a href="<%= STUDY2_RECORD %>" hreflang="en"><%= STUDY2_RECORD.delete_prefix("https://") %></a>, <a href="<%= STUDY2_DATASET %>" hreflang="en">Hugging Face</a></li>
+  <li><a href="<%= t["study2"] %>"><%= t["src_study2"] %></a></li>
   <li><a href="<%= t["compare"] %>"><%= t["src_compare"] %></a></li>
   <li><a href="<%= t["landing"] %>"><%= t["src_landing"] %></a></li>
   <li><a href="https://artfond.me/<%= lang %>/open-calls"><%= t["src_calls"] %></a></li>
